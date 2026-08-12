@@ -32,6 +32,15 @@ The program generates a random number between 1 and 100 and challenges the user 
 6. Continue guessing based on the feedback provided.
 7. The game ends when the correct number is guessed.
 
+Testing
+
+The program was tested successfully using Google Colab with multiple guesses. The program correctly provided feedback for guesses that were too high or too low and displayed the number of attempts after the correct guess.
+
+Author
+
+Abhirami M
+
+
 ## Sample Output
 
 ```text
@@ -53,10 +62,3 @@ Congratulations! You guessed the correct number.
 The number was: 44
 Number of attempts: 12
 
-Testing
-
-The program was tested successfully using Google Colab with multiple guesses. The program correctly provided feedback for guesses that were too high or too low and displayed the number of attempts after the correct guess.
-
-Author
-
-Abhirami M
